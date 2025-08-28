@@ -17,5 +17,5 @@ MapMeld is an open-source mapping and analysis tool designed to make **nature an
 * [[Getting Started](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started)](./Getting-Started)
 * [[Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld)](./Using-MapMeld)
 * [[Built-in Maps](https://github.com/ShrutiMone/MapMeld/wiki/Built%E2%80%90in-Maps-Library)](./Built-in-Maps-Library)
-* [[Examples](https://chatgpt.com/c/Examples--Case-Studies)](./Examples--Case-Studies)
+* [[Examples](https://github.com/ShrutiMone/MapMeld/wiki/Examples-and-Case-Studies)](./Examples--Case-Studies)
 * [[Developer Guide](https://chatgpt.com/c/Developer-Guide)](./Developer-Guide)

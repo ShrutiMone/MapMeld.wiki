@@ -18,7 +18,7 @@
 
 ### 🧑‍💻 Developers
 - [🛠️ Developer Guide](https://github.com/ShrutiMone/MapMeld/wiki/Developers#%EF%B8%8F-developer-guide)
-- [Tech Stack](https://github.com/ShrutiMone/MapMeld/wiki/Developers#tech-stack)
+- [💻 Tech Stack](https://github.com/ShrutiMone/MapMeld/wiki/Developers#tech-stack)
 
 ### 🤝 Community
 - [🙋 Contributing](https://github.com/ShrutiMone/MapMeld/wiki/Community#-contributing)

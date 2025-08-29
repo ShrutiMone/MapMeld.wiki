@@ -27,12 +27,3 @@ Select the first result<br>
 This will add a layer of the distribution of this species.<br>
 Now you can add a built in map (eg. the forest map of India)<br>
 You can now compare the distribution of forests and the bird easily with the help of overlaid maps!
-
-
-
-## old documentation
-
-
-### 🔗 Quick Links
-
-[Getting Started](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started)  •  [Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld)  •  [Built-in Maps](https://github.com/ShrutiMone/MapMeld/wiki/Built%E2%80%90in-Maps-Library)  •  [Examples](https://github.com/ShrutiMone/MapMeld/wiki/Examples-and-Case-Studies)  •  [Developer Guide](https://github.com/ShrutiMone/MapMeld/wiki/Developers'-Guide)

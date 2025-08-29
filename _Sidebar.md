@@ -21,7 +21,7 @@
 - [Tech Stack](https://github.com/ShrutiMone/MapMeld/wiki/Developers#tech-stack)
 
 ### 🤝 Community
-- [Contributing](https://github.com/ShrutiMone/MapMeld/wiki/Community#-contributing)
+- [🙋 Contributing](https://github.com/ShrutiMone/MapMeld/wiki/Community#-contributing)
 - [➕ Good First Tasks](https://github.com/ShrutiMone/MapMeld/wiki/Community#-good-first-tasks)
 - [❓ FAQ & Troubleshooting](https://github.com/ShrutiMone/MapMeld/wiki/Community#-faq--troubleshooting)
 - [🙌 Credits & License](https://github.com/ShrutiMone/MapMeld/wiki/Community#-credits--license)

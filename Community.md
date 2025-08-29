@@ -1,11 +1,12 @@
 ### 🤝 Contributing
 
 We welcome contributions!<br>
-How to Contribute<br>
-Fork the repo.<br>
-Create a new branch.<br>
-Add your feature or fix.<br>
-Submit a Pull Request.<br>
+
+How to Contribute
+1. Fork the repo.<br>
+2. Create a new branch.<br>
+3. Add your feature or fix.<br>
+4. Submit a Pull Request.<br>
 
 ### ➕ Good First Tasks
 

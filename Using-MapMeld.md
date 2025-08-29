@@ -1,5 +1,3 @@
-[Getting Started](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started)  |  [Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld)  |  [Built-in Maps](https://github.com/ShrutiMone/MapMeld/wiki/Built%E2%80%90in-Maps-Library)  |  [Examples](https://github.com/ShrutiMone/MapMeld/wiki/Examples-and-Case-Studies)  |  [Developer Guide](https://github.com/ShrutiMone/MapMeld/wiki/Developers'-Guide)
-
 ## 🗺️ Using MapMeld
 * ### ➕ Add Layers
   * **Built-in maps**: You can choose to render a map stored in MapMeld for quick reference
@@ -22,7 +20,7 @@ Use the right side-bar to manage layers using various settings
 Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left
 ***
 
-## 💡 An example to start with!
+### 💡 An example to start with!
 
 In the GBIF data option, search for the species 'Cyornis tickelliae', the scientific name for Tickell's Blue Flycatcher.<br>
 Select the first result<br>

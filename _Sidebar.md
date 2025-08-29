@@ -17,17 +17,17 @@
   - [💡 An Example to Start With](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-an-example-to-start-with)
 
 ### 🧑‍💻 Developers
-- [🛠️ Developer Guide](Developer-Guide)
-- [Tech Stack](Tech-Stack)
+- [🛠️ Developer Guide](https://github.com/ShrutiMone/MapMeld/wiki/Developers#%EF%B8%8F-developer-guide)
+- [Tech Stack](https://github.com/ShrutiMone/MapMeld/wiki/Developers#tech-stack)
 
 ### 🤝 Community
-- [Contributing](Contributing)
-- [➕ Good First Tasks](Good-First-Tasks)
-- [❓ FAQ & Troubleshooting](FAQ-and-Troubleshooting)
-- [🙌 Credits & License](Credits-and-License)
+- [Contributing](https://github.com/ShrutiMone/MapMeld/wiki/Community#-contributing)
+- [➕ Good First Tasks](https://github.com/ShrutiMone/MapMeld/wiki/Community#-good-first-tasks)
+- [❓ FAQ & Troubleshooting](https://github.com/ShrutiMone/MapMeld/wiki/Community#-faq--troubleshooting)
+- [🙌 Credits & License](https://github.com/ShrutiMone/MapMeld/wiki/Community#-credits--license)
 
 ### 📚 Examples
-- [Examples and Case Studies](Examples-and-Case-Studies)
+- [Examples and Case Studies](https://github.com/ShrutiMone/MapMeld/wiki/Examples-and-Case-Studies)
 
 ### 🔗 Quick Links
-- [Built-in Maps Library](Built-in-Maps-Library)
+- [Built-in Maps Library](https://github.com/ShrutiMone/MapMeld/wiki/Built%E2%80%90in-Maps-Library)

@@ -1,29 +1,29 @@
-Requirements
+## Getting Started
 
-Node.js (>= 16)
-
-A modern browser (Chrome, Firefox, Edge, Safari)
-
-Installation
-# Clone the repository
-git clone https://github.com/your-username/MapMeld.git
-cd MapMeld
-
-# Install dependencies
-npm install
-
-# Run development server
-npm start
+To access the tool, you can visit [https://shrutimone.github.io/MapMeld](https://shrutimone.github.io/MapMeld)
 
 
-Visit http://localhost:3000 in your browser to open MapMeld.
+This is the home page of MapMeld - 
 
-First Example
+<img width="678" height="458" alt="home_page" src="https://github.com/user-attachments/assets/7fc54ac2-2e5c-4386-8c78-af16e7c6df02" />
 
-Launch the app.
+This is the Left-side Sidebar, from where different types of Maps can be added and file can be opened.
 
-Add the OpenStreetMap base layer.
+<img width="678" height="458" alt="home_page_left_sidebar" src="https://github.com/user-attachments/assets/3a3b8656-a896-4ff4-9a54-c3128744721d" />
 
-Upload a GeoJSON file (e.g., sample rivers).
+This is the Right-side Sidebar, from where the layers can be controlled and MapMeld file can be exported.
 
-Toggle visibility and explore your first custom map!
+<img width="678" height="458" alt="home_page_right_sidebar" src="https://github.com/user-attachments/assets/0ce62edc-b3e3-48b5-a1ef-39f2ae28632d" />
+.
+
+Finally, this is the actual map which you can view and control through various functionalities
+
+<img width="678" height="458" alt="map_view" src="https://github.com/user-attachments/assets/44f0911d-51f3-44e2-bc1d-9e8eb3368f09" />
+
+## Running MapMeld yourself
+
+To run the React App locally, follow the following steps -  
+1. Download a copy of MapMeld's source code
+2. Download and install `Node.js` and `npm` from [their website](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
+3. In the `/MapMeld` folder (the root directory), run the command `npm install` on command-line.
+4. Finally, execute the command `npm run start`. This executes the React code, and you will be able to access the website by visiting [http://localhost:3000/#/](http://localhost:3000/#/) on your browser.

@@ -7,14 +7,14 @@
 - [Running MapMeld yourself](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#running-mapmeld-yourself)
 
 ### 📖 Documentation
-- [🗺️ Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#%EF%B8%8F-using-mapmeld)
-  - [➕ Add Layers](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#-add-layers)
-  - [✏️ Custom Draw](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#%EF%B8%8F-custom-draw)
-  - [🍀 GBIF Data](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#-gbif-data)
-  - [📥 Import MapMeld file](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#-import-mapmeld-file)
-  - [🛠️ Manage Layers](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#%EF%B8%8F-manage-layers)
-  - [💾 Export File](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#-export-file)
-  - [💡 An Example to Start With](https://github.com/ShrutiMone/MapMeld/wiki/Using-MapMeld#-an-example-to-start-with)
+- [🗺️ Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#%EF%B8%8F-using-mapmeld)
+  - [➕ Add Layers](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-add-layers)
+  - [✏️ Custom Draw](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#%EF%B8%8F-custom-draw)
+  - [🍀 GBIF Data](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-gbif-data)
+  - [📥 Import MapMeld file](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-import-mapmeld-file)
+  - [🛠️ Manage Layers](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#%EF%B8%8F-manage-layers)
+  - [💾 Export File](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-export-file)
+  - [💡 An Example to Start With](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-an-example-to-start-with)
 
 ### 🧑‍💻 Developers
 - [🛠️ Developer Guide](Developer-Guide)

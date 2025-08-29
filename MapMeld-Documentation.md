@@ -31,19 +31,7 @@ You can now compare the distribution of forests and the bird easily with the hel
 
 
 ## old documentation
-### Welcome to **MapMeld**
 
-MapMeld is an open-source mapping and analysis tool designed to make **nature and environmental data more accessible**. It allows you to combine multiple datasets (like rivers, forests, and habitats) into one interactive map, giving new perspectives for research, conservation, and decision-making.
-
-### ✨ Features
-
-* Add and manage multiple map layers (upload or use built-in datasets).
-* Built-in maps for forests, rivers, and administrative boundaries.
-* Access to GBIF data
-* Ability to add custom latitude-longitude points and visualize them on the map
-* Control layers: toggle visibility, reorder, or remove.
-* Import and export facility for MapMeld files
-* Lightweight, browser-based, no installation required (just a modern browser).
 
 ### 🔗 Quick Links
 

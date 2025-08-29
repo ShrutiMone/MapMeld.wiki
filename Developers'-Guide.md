@@ -1,5 +1,5 @@
-🛠️ Developer Guide
-Tech Stack
+## 🛠️ Developer Guide
+### Tech Stack
 
 Frontend: React + Tailwind + Bootstrap
 
@@ -23,35 +23,25 @@ Add metadata (name, type, category).
 
 Restart the app → dataset appears in the Built-in Maps list.
 
-🤝 Contributing
+### 🤝 Contributing
 
-We welcome contributions!
+We welcome contributions!<br>
+How to Contribute<br>
+Fork the repo.<br>
+Create a new branch.<br>
+Add your feature or fix.<br>
+Submit a Pull Request.<br>
 
-How to Contribute
+### ➕ Good First Tasks
 
-Fork the repo.
+* Add a new dataset (GeoJSON).
+* Improve the UI for layer management.
+* Fix bugs (check Issues).
 
-Create a new branch.
+### ❓ FAQ & Troubleshooting
 
-Add your feature or fix.
-
-Submit a Pull Request.
-
-Good First Tasks
-
-Add a new dataset (GeoJSON).
-
-Improve the UI for layer management.
-
-Fix bugs (check Issues
-).
-
-❓ FAQ & Troubleshooting
-
-Q: My map is not loading!
-
+Q: My map is not loading!<br>
 Check your internet connection.
-
 Verify the dataset format (.geojson only).
 
 Q: Why is the background turning black when popups appear?
@@ -64,7 +54,7 @@ Make sure the repo is public.
 
 In Settings → Pages, set branch to main and folder to /root.
 
-🙌 Credits & License
+### 🙌 Credits & License
 
 Built with React + Leaflet/MapLibre.
 

@@ -25,7 +25,14 @@
 
 ***
 * ### 🍀 GBIF data
-You can search for species available on GBIF to plot their distribution as a map layer
+  You can search for species available on GBIF to plot their distribution as a map layer.
+   > Steps: <br>
+  In the left sidebar click on GBIF data <br>
+  Fill in the scientific name of the concerned species and select one of the results <br>
+     > <img width="300" height="200" alt="gbif search" src="https://github.com/user-attachments/assets/a193590d-4413-4775-b6eb-32dccf82aa28" /> <br>
+  After clicking on a result, you will see the distribution as a separate map layer <br>
+     > <img width="300" height="323" alt="gbif result" src="https://github.com/user-attachments/assets/8f1085af-a8fd-45c2-a673-36827ccb1c58" />
+
 ***
 * ### 📥 Import MapMeld file
 Allows you to import MapMeld file of earlier work to start where you had left at

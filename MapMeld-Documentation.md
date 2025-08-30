@@ -1,7 +1,16 @@
 ## 🗺️ Using MapMeld
 * ### ➕ Add Layers
   * **Built-in maps**: You can choose to render a map stored in MapMeld for quick reference
+    > Steps: <br>
+  In the left sidebar click on Add a map > Built-in map > Choose the required map (e.g. India's river map) <br>
+     > <img width="300" height="231" alt="add river map" src="https://github.com/user-attachments/assets/f94040a3-6ce1-43c2-89d8-3fbf293ddb6b" />
+
   * **Custom map**: If you have a map of your own, you can upload it through this option
+     > Steps: <br>
+  In the left sidebar click on Add a map > Upload Custom Map <br>
+  Upload the map file in the specified format only and type in the Layer Name for your custom map <br>
+     > <img width="300" height="267" alt="upload custom map" src="https://github.com/user-attachments/assets/730df51b-b2a6-4eb1-88a9-5c2861f79503" />
+
 ***
 * ### ✏️ Custom Draw
 This option allows you to add latitude-longitude points and visualize them on the base map

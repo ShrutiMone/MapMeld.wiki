@@ -52,7 +52,7 @@ Select the first result<br>
 This will add a layer of the distribution of this species.<br>
  > <img width="300" height="323" alt="gbif result" src="https://github.com/user-attachments/assets/8f1085af-a8fd-45c2-a673-36827ccb1c58" /> <br>
 Now you can add a built in map (eg. the forest map of India)<br>
-
+ > <img width="300" height="193" alt="example flycatcher" src="https://github.com/user-attachments/assets/e02f7f5c-ec4b-4fbc-9f80-c02579e5a867" /> <br>
 You can now compare the distribution of forests and the bird easily with the help of overlaid maps!
 
-For more examples refer [Examples]()
+For more examples refer [Examples](https://github.com/ShrutiMone/MapMeld/wiki/Examples#example-1-bird-distribution-vs-rivers)

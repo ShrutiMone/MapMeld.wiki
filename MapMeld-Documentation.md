@@ -43,7 +43,9 @@
   This option allows you to import a new MapMeld file or append layers of a saved MapMeld file into the current file <br>
 ***
 * ### 🛠️ Manage layers
-Use the right side-bar to manage layers using various settings
+  Use the right sidebar to manage layers using various settings.
+  > <img width="300" height="486" alt="right sidebar" src="https://github.com/user-attachments/assets/107cd775-cc75-45a0-b685-6a1fdc7a7610" />
+
 ***
 * ### 💾 Export file
   Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left at.

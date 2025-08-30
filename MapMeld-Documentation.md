@@ -35,7 +35,7 @@
 
 ***
 * ### 📥 Import MapMeld file
-Allows you to import MapMeld file of earlier work to start where you had left at.
+  Allows you to import MapMeld file of earlier work to start where you had left at.
    > Steps: <br>
   In the left sidebar click on Import MapMeld file <br>
   A popup is shown as under <br>
@@ -46,7 +46,7 @@ Allows you to import MapMeld file of earlier work to start where you had left at
 Use the right side-bar to manage layers using various settings
 ***
 * ### 💾 Export file
-Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left at.
+  Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left at.
   > Steps: <br>
   In the right sidebar click on Export button <br>
   A popup is shown as under <br>
@@ -56,8 +56,8 @@ Allows to save the current work by exporting the MapMeld file which you can impo
 ***
 
 ### 💡 An example to start with!
-
-> In the GBIF data option, search for the species 'Cyornis tickelliae', the scientific name for Tickell's Blue Flycatcher.<br>
+  You can try out the tool by following the steps in the example given below:
+  > In the GBIF data option, search for the species 'Cyornis tickelliae', the scientific name for Tickell's Blue Flycatcher.<br>
   > <img width="300" height="200" alt="gbif search" src="https://github.com/user-attachments/assets/a193590d-4413-4775-b6eb-32dccf82aa28" /> <br>
 Select the first result<br>
 This will add a layer of the distribution of this species.<br>

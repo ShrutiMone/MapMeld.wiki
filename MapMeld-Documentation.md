@@ -13,8 +13,16 @@
 
 ***
 * ### ✏️ Custom Draw
-This option allows you to add latitude-longitude points and visualize them on the base map
-You can customize the layer name, colour and the visualization type
+  This option allows you to add latitude-longitude points and visualize them on the base map. You can customize the layer name, colour and the visualization type
+    > Steps: <br>
+  In the left sidebar click on Custom draw <br>
+  Fill in the layer name, colour, select type and coordinate points <br>
+     > <img width="300" height="225" alt="add quadrilateral" src="https://github.com/user-attachments/assets/8c51df30-1804-40c3-bba1-c83d0605d41a" /> <br>
+  After clicking on Add, you can see the custom points added on the map <br>
+     > <img width="300" height="225" alt="added quadrilateral" src="https://github.com/user-attachments/assets/53f35588-6871-4fc9-9cd6-8955f647b150" />
+
+
+
 ***
 * ### 🍀 GBIF data
 You can search for species available on GBIF to plot their distribution as a map layer

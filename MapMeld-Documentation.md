@@ -47,7 +47,10 @@ Allows to save the current work by exporting the MapMeld file which you can impo
 ### 💡 An example to start with!
 
 In the GBIF data option, search for the species 'Cyornis tickelliae', the scientific name for Tickell's Blue Flycatcher.<br>
+<img width="300" height="200" alt="gbif search" src="https://github.com/user-attachments/assets/a193590d-4413-4775-b6eb-32dccf82aa28" /> <br>
 Select the first result<br>
 This will add a layer of the distribution of this species.<br>
+<img width="300" height="323" alt="gbif result" src="https://github.com/user-attachments/assets/8f1085af-a8fd-45c2-a673-36827ccb1c58" />
 Now you can add a built in map (eg. the forest map of India)<br>
+
 You can now compare the distribution of forests and the bird easily with the help of overlaid maps!

@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Welcome to **MapMeld**
+### 🌍 Welcome to **MapMeld**
 
 MapMeld is an open-source mapping and analysis tool designed to make **nature and environmental data more accessible**. It allows you to combine multiple datasets (like rivers, forests, and habitats) into one interactive map, giving new perspectives for research, conservation, and decision-making.
 
@@ -14,8 +14,8 @@ MapMeld is an open-source mapping and analysis tool designed to make **nature an
 * Import and export facility for MapMeld files
 * Lightweight, browser-based, no installation required (just a modern browser).
 
-
-To access the tool, you can visit [https://shrutimone.github.io/MapMeld](https://shrutimone.github.io/MapMeld)
+### ❔Where to access the tool
+  - To access the tool, you can visit [https://shrutimone.github.io/MapMeld](https://shrutimone.github.io/MapMeld)
 
 
 This is the home page of MapMeld - 
@@ -35,7 +35,7 @@ Finally, this is the actual map which you can view and control through various f
 
 <img width="678" height="458" alt="map_view" src="https://github.com/user-attachments/assets/44f0911d-51f3-44e2-bc1d-9e8eb3368f09" />
 
-## Running MapMeld yourself
+## ✔️ Running MapMeld yourself
 
 To run the React App locally, follow the following steps -  
 1. Download a copy of MapMeld's source code

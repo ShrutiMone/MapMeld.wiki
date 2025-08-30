@@ -1,10 +1,10 @@
 ## 🌍 MapMeld Wiki
 
 ### 🚀 Getting Started
-- [Welcome to MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#welcome-to-mapmeld)
+- [🌍 Welcome to MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#welcome-to-mapmeld)
 - [✨ Features](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#-features)
-- [Getting Started](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#getting-started)
-- [Running MapMeld yourself](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#running-mapmeld-yourself)
+- [❔ Where to access the tool](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#where-to-access-the-tool)
+- [✔️ Running MapMeld yourself](https://github.com/ShrutiMone/MapMeld/wiki/Getting-Started#running-mapmeld-yourself)
 
 ### 📖 Documentation
 - [🗺️ Using MapMeld](https://github.com/ShrutiMone/MapMeld/wiki/MapMeld-Documentation#%EF%B8%8F-using-mapmeld)

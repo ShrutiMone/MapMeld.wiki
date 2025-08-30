@@ -35,13 +35,24 @@
 
 ***
 * ### 📥 Import MapMeld file
-Allows you to import MapMeld file of earlier work to start where you had left at
+Allows you to import MapMeld file of earlier work to start where you had left at.
+   > Steps: <br>
+  In the left sidebar click on Import MapMeld file <br>
+  A popup is shown as under <br>
+      <img width="300" height="220" alt="import file" src="https://github.com/user-attachments/assets/b87e8940-13fa-4c20-a0f5-ba3cf5533d7e" /> <br>
+  This option allows you to import a new MapMeld file or append layers of a saved MapMeld file into the current file <br>
 ***
 * ### 🛠️ Manage layers
 Use the right side-bar to manage layers using various settings
 ***
 * ### 💾 Export file
-Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left
+Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left at.
+  > Steps: <br>
+  In the right sidebar click on Export button <br>
+  A popup is shown as under <br>
+      <img width="300" height="183" alt="export file" src="https://github.com/user-attachments/assets/7051fa53-66f1-43a8-8a5d-d1b06ccee4fe" /> <br>
+  When clicked on Export as .MapMeld file, the file gets downloaded.<br>
+  You can import it later to complete the work, or append its layers into another file.
 ***
 
 ### 💡 An example to start with!

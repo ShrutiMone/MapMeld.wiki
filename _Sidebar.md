@@ -27,7 +27,8 @@
 - [🙌 Credits & License](https://github.com/ShrutiMone/MapMeld/wiki/Community#-credits--license)
 
 ### 📚 Examples
-- [Examples and Case Studies](https://github.com/ShrutiMone/MapMeld/wiki/Examples-and-Case-Studies)
+- [Example 1: Bird Distribution vs Rivers](https://github.com/ShrutiMone/MapMeld/wiki/Examples#example-1-bird-distribution-vs-rivers)
+- [Example 2: State-wise Forest Distribution](https://github.com/ShrutiMone/MapMeld/wiki/Examples#example-2-forest-cover-by-state)
 
 ### 🔗 Quick Links
 - [Built-in Maps Library](https://github.com/ShrutiMone/MapMeld/wiki/Built%E2%80%90in-Maps-Library)

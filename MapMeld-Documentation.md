@@ -2,12 +2,12 @@
 * ### ➕ Add Layers
   * **Built-in maps**: You can choose to render a map stored in MapMeld for quick reference
     > Steps: <br>
-  In the left sidebar click on Add a map > Built-in map > Choose the required map (e.g. India's river map) <br>
+  In the left sidebar click on _Add a map_ > _Built-in map_ > Choose the required map (e.g. India's river map) <br>
      > <img width="300" height="231" alt="add river map" src="https://github.com/user-attachments/assets/f94040a3-6ce1-43c2-89d8-3fbf293ddb6b" />
 
   * **Custom map**: If you have a map of your own, you can upload it through this option
      > Steps: <br>
-  In the left sidebar click on Add a map > Upload Custom Map <br>
+  In the left sidebar click on _Add a map_ > _Upload Custom Map_ <br>
   Upload the map file in the specified format only and type in the Layer Name for your custom map <br>
      > <img width="300" height="267" alt="upload custom map" src="https://github.com/user-attachments/assets/730df51b-b2a6-4eb1-88a9-5c2861f79503" />
 
@@ -15,10 +15,10 @@
 * ### ✏️ Custom Draw
   This option allows you to add latitude-longitude points and visualize them on the base map. You can customize the layer name, colour and the visualization type
     > Steps: <br>
-  In the left sidebar click on Custom draw <br>
+  In the left sidebar click on _Custom draw_ <br>
   Fill in the layer name, colour, select type and coordinate points <br>
      > <img width="300" height="225" alt="add quadrilateral" src="https://github.com/user-attachments/assets/8c51df30-1804-40c3-bba1-c83d0605d41a" /> <br>
-  After clicking on Add, you can see the custom points added on the map <br>
+  After clicking on _Add_, you can see the custom points added on the map <br>
      > <img width="300" height="225" alt="added quadrilateral" src="https://github.com/user-attachments/assets/53f35588-6871-4fc9-9cd6-8955f647b150" />
 
 
@@ -27,7 +27,7 @@
 * ### 🍀 GBIF data
   You can search for species available on GBIF to plot their distribution as a map layer.
    > Steps: <br>
-  In the left sidebar click on GBIF data <br>
+  In the left sidebar click on _GBIF data_ <br>
   Fill in the scientific name of the concerned species and select one of the results <br>
      > <img width="300" height="200" alt="gbif search" src="https://github.com/user-attachments/assets/a193590d-4413-4775-b6eb-32dccf82aa28" /> <br>
   After clicking on a result, you will see the distribution as a separate map layer <br>
@@ -37,7 +37,7 @@
 * ### 📥 Import MapMeld file
   Allows you to import MapMeld file of earlier work to start where you had left at.
    > Steps: <br>
-  In the left sidebar click on Import MapMeld file <br>
+  In the left sidebar click on _Import MapMeld file_ <br>
   A popup is shown as under <br>
       <img width="300" height="220" alt="import file" src="https://github.com/user-attachments/assets/b87e8940-13fa-4c20-a0f5-ba3cf5533d7e" /> <br>
   This option allows you to import a new MapMeld file or append layers of a saved MapMeld file into the current file <br>
@@ -50,7 +50,7 @@
 * ### 💾 Export file
   Allows to save the current work by exporting the MapMeld file which you can import it later to resume working from where you had left at.
   > Steps: <br>
-  In the right sidebar click on Export button <br>
+  In the right sidebar click on the _Export_ button <br>
   A popup is shown as under <br>
       <img width="300" height="183" alt="export file" src="https://github.com/user-attachments/assets/7051fa53-66f1-43a8-8a5d-d1b06ccee4fe" /> <br>
   When clicked on Export as .MapMeld file, the file gets downloaded.<br>

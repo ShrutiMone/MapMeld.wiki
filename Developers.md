@@ -3,15 +3,16 @@
 
 Frontend: React + Tailwind + Bootstrap
 
-Mapping: Leaflet / MapLibre
+Mapping: Leaflet
 
-Data: GeoJSON
+Map Data: Stored in the form of layers, as a JSON Object
 
 File Structure
 /src
+  /assets       -> Favicon
   /components   -> UI components (sidebar, popup, controls)
-  /maps         -> Built-in datasets (GeoJSON files)
-  /utils        -> Helpers for map rendering
+  /data         -> Built-in and default maps
+  /pages        -> UI Pages - AboutPage, HowToUsePage and MapPage
 
 Add a New Built-in Dataset
 

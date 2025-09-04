@@ -32,8 +32,8 @@ In Settings → Pages, set branch to main and folder to /root.
 
 ### 🙌 Credits & License
 
-Built with React + Leaflet/MapLibre.
+Built with React + Leaflet.
 
-Data sources: Forest Survey of India, OpenStreetMap, India Water Resources.
-
-License: MIT – free to use, modify, and share.
+Data sources:  
+Basemap : OpenStreetMap  
+Vegetation Map of India : Reddy, C. S., Jha, C. S., Diwakar, P. G., & Dadhwal, V. K. (2015). Nationwide classification of forest types of India using remote sensing and GIS. Environmental monitoring and assessment, 187(12), 777.  
